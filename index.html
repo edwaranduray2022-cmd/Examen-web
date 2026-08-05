@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Práctico - Desarrollo Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo">TechSolutions</div>
+        <nav class="main-nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#tabla">Comparativa</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-content">
+                <h1>Soluciones Tecnológicas Integrales</h1>
+                <p>Optimizamos el rendimiento y la infraestructura digital de tu empresa con altos estándares de calidad.</p>
+                
+                <div class="hero-features">
+                    <span>✔ Soporte 24/7</span>
+                    <span>✔ Redes Seguras</span>
+                    <span>✔ Garantía Profesional</span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn-primary">Contáctanos</a>
+                    <a href="#servicios" class="btn-secondary">Ver Servicios</a>
+                </div>
+            </div>
+        </section>
+            <div class="hero-content">
+            </div>
+        </section>
+
+        <section id="servicios" class="services-section">
+        <section id="servicios" class="services-section">
+            <h2>Nuestros Servicios</h2>
+            <ul class="services-list">
+                <li>
+                    <h3>Soporte Técnico Especializado</h3>
+                    <p>Diagnóstico de hardware, optimización de equipos y solución de errores en sistemas operativos.</p>
+                </li>
+                <li>
+                    <h3>Redes Informáticas y Conectividad</h3>
+                    <p>Diseño de redes, configuración de routers, switches y cableado estructurado seguro.</p>
+                </li>
+                <li>
+                    <h3>Desarrollo y Mantenimiento Web</h3>
+                    <p>Creación de páginas web profesionales, adaptables a móviles y optimizadas para velocidad.</p>
+                </li>
+                <li>
+                    <h3>Seguridad Informática</h3>
+                    <p>Implementación de respaldos de datos, cortafuegos y protección contra amenazas digitales.</p>
+                </li>
+            </ul>
+        </section>
+        </section>
+
+        <section id="tabla" class="table-section">
+            <h2>Planes y Tarifas</h2>
+            <table class="advanced-table">
+                <thead>
+                    <tr>
+                        <th>Nivel de Servicio</th>
+                        <th>Características Principales</th>
+                        <th>Precio Mensual</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Básico</td>
+                        <td>Mantenimiento preventivo y limpieza de equipos.</td>
+                        <td>$30</td>
+                    </tr>
+                    <tr>
+                        <td>Avanzado</td>
+                        <td>Gestión de redes, seguridad y respaldo de datos.</td>
+                        <td>$60</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">Empresarial (VIP)</td>
+                        <td>Soporte prioritario 24/7 + Monitoreo de servidores.</td>
+                        <td rowspan="2">$150</td>
+                    </tr>
+                    <tr>
+                        <td>Incluye consultoría de ciberseguridad mensual.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <h2>Galería de Proyectos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="Mantenimiento de Redes.png" alt="Mantenimiento de Redes">
+                    <p>Cableado estructurado y configuración de switches.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="Reparación de hardware .png" alt="Reparación de Hardware">
+                    <p>Diagnóstico avanzado y optimización de estaciones de trabajo.</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="desarrollo de software.png" alt="Desarrollo de Software">
+                    <p>Creación de interfaces responsivas y modernas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <h2>Contactanos</h2>
+            <form action="#" method="POST" class="contact-form">
+                
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre completo">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+
+                <label for="asunto">Asunto:</label>
+                <select id="asunto" name="asunto" required>
+                    <option value="">Seleccione un asunto</option>
+                    <option value="soporte">Soporte Técnico</option>
+                    <option value="redes">Redes</option>
+                    <option value="web">Desarrollo Web</option>
+                </select>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 TechSolutions - Edwar David Anduray Sánchez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
